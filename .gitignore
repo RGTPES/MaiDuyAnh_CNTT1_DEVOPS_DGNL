@@ -8,3 +8,7 @@ build/
 .vscode/
 .DS_Store
 *.log
+
+# Môi trường chứa thông tin nhạy cảm
+.env
+**/.env
